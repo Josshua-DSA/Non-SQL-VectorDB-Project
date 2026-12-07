@@ -1,0 +1,935 @@
+[
+  {
+    "config": {
+      "name": "chunk_120_minilm",
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "embedding_dim": 384,
+      "chunk_size": 120,
+      "chunk_overlap": 20,
+      "normalize_embeddings": true,
+      "distance_metric": "cosine",
+      "total_chunks_indexed": 9158
+    },
+    "split": "test",
+    "num_queries": 323,
+    "elapsed_seconds": 3.24,
+    "metrics": {
+      "precision@5": 0.3071,
+      "recall@5": 0.1226,
+      "mrr@5": 0.5246,
+      "ndcg@5": 0.3572,
+      "precision@10": 0.2399,
+      "recall@10": 0.157,
+      "mrr@10": 0.5314,
+      "ndcg@10": 0.3265
+    },
+    "sample_successes": [
+      {
+        "query_id": "PLAIN-488",
+        "query_text": "adenovirus 36",
+        "num_relevant_in_qrels": 15,
+        "top_docs": [
+          {
+            "doc_id": "MED-1798",
+            "title": "Adenovirus 36 infection and obesity.",
+            "distance": 0.2859,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-1804",
+            "title": "Human adenovirus-36 and childhood obesity.",
+            "distance": 0.3712,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-1800",
+            "title": "Adenovirus-36 Is Associated with Obesity in Children and Adults in Sweden as Determined by Rapid ELISA",
+            "distance": 0.3784,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-1808",
+            "title": "Human adenovirus-36 antibody status is associated with obesity in children.",
+            "distance": 0.4013,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-1796",
+            "title": "Association of Adenovirus 36 Infection with Obesity and Metabolic Markers in Humans: A Meta-Analysis of Observational Studies",
+            "distance": 0.4384,
+            "qrel_score": 1
+          }
+        ],
+        "metrics": {
+          "precision@5": 1.0,
+          "recall@5": 0.3333,
+          "mrr@5": 1.0,
+          "ndcg@5": 1.0,
+          "precision@10": 1.0,
+          "recall@10": 0.6667,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        }
+      },
+      {
+        "query_id": "PLAIN-660",
+        "query_text": "beans",
+        "num_relevant_in_qrels": 475,
+        "top_docs": [
+          {
+            "doc_id": "MED-4991",
+            "title": "Bean consumption is associated with greater nutrient intake, reduced systolic blood pressure, lower body weight, and a smaller waist circumference ...",
+            "distance": 0.5348,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-1880",
+            "title": "Effect of cooking and germination on phenolic composition and biological properties of dark beans (Phaseolus vulgaris L.).",
+            "distance": 0.5534,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-3138",
+            "title": "Perceptions of flatulence from bean consumption among adults in 3 feeding studies",
+            "distance": 0.5602,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-3136",
+            "title": "Influence of frequent and long-term bean consumption on colonic function and fermentation.",
+            "distance": 0.5758,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-2147",
+            "title": "Phaseolus beans: impact on glycaemic response and chronic disease risk in human subjects.",
+            "distance": 0.6054,
+            "qrel_score": 1
+          }
+        ],
+        "metrics": {
+          "precision@5": 1.0,
+          "recall@5": 0.0105,
+          "mrr@5": 1.0,
+          "ndcg@5": 1.0,
+          "precision@10": 1.0,
+          "recall@10": 0.0211,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        }
+      },
+      {
+        "query_id": "PLAIN-671",
+        "query_text": "benzene",
+        "num_relevant_in_qrels": 1,
+        "top_docs": [
+          {
+            "doc_id": "MED-4857",
+            "title": "Benzene in infant carrot juice: further insight into formation mechanism and risk assessment including consumption data from the DONALD study.",
+            "distance": 0.5496,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-5122",
+            "title": "High levels of carcinogenic polycyclic aromatic hydrocarbons in mate drinks.",
+            "distance": 0.6075,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4037",
+            "title": "Carcinogenic potencies of polycyclic aromatic hydrocarbons for back-door neighbors of restaurants with cooking emissions.",
+            "distance": 0.6161,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-2678",
+            "title": "Polycyclic aromatic hydrocarbons in smoked food products and commercial liquid smoke flavourings.",
+            "distance": 0.6225,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4973",
+            "title": "Concentration and profile of 22 urinary polycyclic aromatic hydrocarbon metabolites in the US population.",
+            "distance": 0.6257,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@5": 1.0,
+          "precision@10": 0.1,
+          "recall@10": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        }
+      }
+    ],
+    "sample_failures": [
+      {
+        "query_id": "PLAIN-227",
+        "query_text": "Increasing Muscle Strength with Fenugreek",
+        "num_relevant_in_qrels": 40,
+        "top_docs": [
+          {
+            "doc_id": "MED-3459",
+            "title": "Whole-Body Vibration and the Prevention and Treatment of Delayed-Onset Muscle Soreness",
+            "distance": 0.5928,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4830",
+            "title": "Statin therapy induces ultrastructural damage in skeletal muscle in patients without myalgia.",
+            "distance": 0.6111,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-3460",
+            "title": "Massage therapy attenuates inflammatory signaling after exercise-induced muscle damage.",
+            "distance": 0.618,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4828",
+            "title": "Association between statin-associated myopathy and skeletal muscle damage",
+            "distance": 0.6218,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-3467",
+            "title": "Antioxidant diet supplementation enhances aerobic performance in amateur sportsmen.",
+            "distance": 0.6265,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "ndcg@5": 0.0,
+          "precision@10": 0.0,
+          "recall@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0
+        }
+      },
+      {
+        "query_id": "PLAIN-238",
+        "query_text": "How Chemically Contaminated Are We?",
+        "num_relevant_in_qrels": 54,
+        "top_docs": [
+          {
+            "doc_id": "MED-3590",
+            "title": "Male reproductive organs are at risk from environmental hazards",
+            "distance": 0.4124,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-999",
+            "title": "Polybrominated diphenyl ethers in food and human dietary exposure: a review of the recent scientific literature.",
+            "distance": 0.4537,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4911",
+            "title": "The environmental and public health risks associated with arsenical use in animal feeds.",
+            "distance": 0.4622,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-5104",
+            "title": "Brominated flame retardants in US food.",
+            "distance": 0.4653,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-2391",
+            "title": "Perfluorinated Compounds, Polychlorinated Biphenyls, and Organochlorine Pesticide Contamination in Composite Food Samples from Dallas, Texas, USA",
+            "distance": 0.4694,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "ndcg@5": 0.0,
+          "precision@10": 0.0,
+          "recall@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0
+        }
+      },
+      {
+        "query_id": "PLAIN-320",
+        "query_text": "Breast Cancer and Diet",
+        "num_relevant_in_qrels": 42,
+        "top_docs": [
+          {
+            "doc_id": "MED-2437",
+            "title": "Diet and breast cancer: understanding risks and benefits.",
+            "distance": 0.1734,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-5066",
+            "title": "Influence of a Diet Very High in Vegetables, Fruit, and Fiber and Low in Fat on Prognosis Following Treatment for Breast Cancer",
+            "distance": 0.2053,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-3123",
+            "title": "The DietCompLyf study: a prospective cohort study of breast cancer survival and phytoestrogen consumption.",
+            "distance": 0.2393,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-2417",
+            "title": "Empirically derived dietary patterns and risk of postmenopausal breast cancer in a large prospective cohort study.",
+            "distance": 0.2517,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-2423",
+            "title": "Dietary patterns and breast cancer risk among women.",
+            "distance": 0.2554,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "ndcg@5": 0.0,
+          "precision@10": 0.0,
+          "recall@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "config": {
+      "name": "chunk_250_minilm",
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "embedding_dim": 384,
+      "chunk_size": 250,
+      "chunk_overlap": 50,
+      "normalize_embeddings": true,
+      "distance_metric": "cosine",
+      "total_chunks_indexed": 4808
+    },
+    "split": "test",
+    "num_queries": 323,
+    "elapsed_seconds": 2.51,
+    "metrics": {
+      "precision@5": 0.3022,
+      "recall@5": 0.1151,
+      "mrr@5": 0.4967,
+      "ndcg@5": 0.3389,
+      "precision@10": 0.2399,
+      "recall@10": 0.1539,
+      "mrr@10": 0.5028,
+      "ndcg@10": 0.3136
+    },
+    "sample_successes": [
+      {
+        "query_id": "PLAIN-488",
+        "query_text": "adenovirus 36",
+        "num_relevant_in_qrels": 15,
+        "top_docs": [
+          {
+            "doc_id": "MED-1800",
+            "title": "Adenovirus-36 Is Associated with Obesity in Children and Adults in Sweden as Determined by Rapid ELISA",
+            "distance": 0.3784,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-1798",
+            "title": "Adenovirus 36 infection and obesity.",
+            "distance": 0.4038,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-1808",
+            "title": "Human adenovirus-36 antibody status is associated with obesity in children.",
+            "distance": 0.4136,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-1796",
+            "title": "Association of Adenovirus 36 Infection with Obesity and Metabolic Markers in Humans: A Meta-Analysis of Observational Studies",
+            "distance": 0.4384,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-1804",
+            "title": "Human adenovirus-36 and childhood obesity.",
+            "distance": 0.4388,
+            "qrel_score": 1
+          }
+        ],
+        "metrics": {
+          "precision@5": 1.0,
+          "recall@5": 0.3333,
+          "mrr@5": 1.0,
+          "ndcg@5": 1.0,
+          "precision@10": 1.0,
+          "recall@10": 0.6667,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        }
+      },
+      {
+        "query_id": "PLAIN-660",
+        "query_text": "beans",
+        "num_relevant_in_qrels": 475,
+        "top_docs": [
+          {
+            "doc_id": "MED-4991",
+            "title": "Bean consumption is associated with greater nutrient intake, reduced systolic blood pressure, lower body weight, and a smaller waist circumference ...",
+            "distance": 0.5444,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-3138",
+            "title": "Perceptions of flatulence from bean consumption among adults in 3 feeding studies",
+            "distance": 0.5688,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-3136",
+            "title": "Influence of frequent and long-term bean consumption on colonic function and fermentation.",
+            "distance": 0.5738,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-2147",
+            "title": "Phaseolus beans: impact on glycaemic response and chronic disease risk in human subjects.",
+            "distance": 0.6054,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-3132",
+            "title": "Legume promotion in counselling: an e-mail survey of dietitians.",
+            "distance": 0.6355,
+            "qrel_score": 1
+          }
+        ],
+        "metrics": {
+          "precision@5": 1.0,
+          "recall@5": 0.0105,
+          "mrr@5": 1.0,
+          "ndcg@5": 1.0,
+          "precision@10": 1.0,
+          "recall@10": 0.0211,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        }
+      },
+      {
+        "query_id": "PLAIN-671",
+        "query_text": "benzene",
+        "num_relevant_in_qrels": 1,
+        "top_docs": [
+          {
+            "doc_id": "MED-4857",
+            "title": "Benzene in infant carrot juice: further insight into formation mechanism and risk assessment including consumption data from the DONALD study.",
+            "distance": 0.5841,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-4037",
+            "title": "Carcinogenic potencies of polycyclic aromatic hydrocarbons for back-door neighbors of restaurants with cooking emissions.",
+            "distance": 0.6161,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-2678",
+            "title": "Polycyclic aromatic hydrocarbons in smoked food products and commercial liquid smoke flavourings.",
+            "distance": 0.6225,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-5122",
+            "title": "High levels of carcinogenic polycyclic aromatic hydrocarbons in mate drinks.",
+            "distance": 0.6263,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-2652",
+            "title": "Xeno-estrogenic compounds in precipitation.",
+            "distance": 0.6296,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@5": 1.0,
+          "precision@10": 0.1,
+          "recall@10": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        }
+      }
+    ],
+    "sample_failures": [
+      {
+        "query_id": "PLAIN-78",
+        "query_text": "What Do Meat Purge and Cola Have in Common?",
+        "num_relevant_in_qrels": 62,
+        "top_docs": [
+          {
+            "doc_id": "MED-3494",
+            "title": "Reducing the fat content in ground beef without sacrificing quality: a review.",
+            "distance": 0.563,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-1601",
+            "title": "Survey of naturally and conventionally cured commercial frankfurters, ham, and bacon for physio-chemical characteristics that affect bacterial growth.",
+            "distance": 0.567,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-5110",
+            "title": "Applying morphologic techniques to evaluate hotdogs: what is in the hotdogs we eat?",
+            "distance": 0.579,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-2700",
+            "title": "The effect of blood removal on oxidation and shelf life of broiler breast meat.",
+            "distance": 0.583,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-2671",
+            "title": "Microbiology of fresh and restructured lamb meat: a review.",
+            "distance": 0.5882,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "ndcg@5": 0.0,
+          "precision@10": 0.0,
+          "recall@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0
+        }
+      },
+      {
+        "query_id": "PLAIN-227",
+        "query_text": "Increasing Muscle Strength with Fenugreek",
+        "num_relevant_in_qrels": 40,
+        "top_docs": [
+          {
+            "doc_id": "MED-3459",
+            "title": "Whole-Body Vibration and the Prevention and Treatment of Delayed-Onset Muscle Soreness",
+            "distance": 0.5928,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4830",
+            "title": "Statin therapy induces ultrastructural damage in skeletal muscle in patients without myalgia.",
+            "distance": 0.6309,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4505",
+            "title": "Dietary nitrate reduces maximal oxygen consumption while maintaining work performance in maximal exercise.",
+            "distance": 0.6349,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-3460",
+            "title": "Massage therapy attenuates inflammatory signaling after exercise-induced muscle damage.",
+            "distance": 0.6385,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4405",
+            "title": "Creatine: are the benefits worth the risk?",
+            "distance": 0.6439,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "ndcg@5": 0.0,
+          "precision@10": 0.0,
+          "recall@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0
+        }
+      },
+      {
+        "query_id": "PLAIN-238",
+        "query_text": "How Chemically Contaminated Are We?",
+        "num_relevant_in_qrels": 54,
+        "top_docs": [
+          {
+            "doc_id": "MED-999",
+            "title": "Polybrominated diphenyl ethers in food and human dietary exposure: a review of the recent scientific literature.",
+            "distance": 0.4643,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-2391",
+            "title": "Perfluorinated Compounds, Polychlorinated Biphenyls, and Organochlorine Pesticide Contamination in Composite Food Samples from Dallas, Texas, USA",
+            "distance": 0.4694,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-5077",
+            "title": "Chemical, microbial and physical evaluation of commercial bottled waters in greater Houston area of Texas.",
+            "distance": 0.4697,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-5104",
+            "title": "Brominated flame retardants in US food.",
+            "distance": 0.4832,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-3630",
+            "title": "Radioactive fallout in the United States due to the Fukushima nuclear plant accident.",
+            "distance": 0.4844,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "ndcg@5": 0.0,
+          "precision@10": 0.0,
+          "recall@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "config": {
+      "name": "chunk_250_multilingual",
+      "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "embedding_dim": 384,
+      "chunk_size": 250,
+      "chunk_overlap": 50,
+      "normalize_embeddings": true,
+      "distance_metric": "cosine",
+      "total_chunks_indexed": 4808
+    },
+    "split": "test",
+    "num_queries": 323,
+    "elapsed_seconds": 3.25,
+    "metrics": {
+      "precision@5": 0.2297,
+      "recall@5": 0.0788,
+      "mrr@5": 0.3983,
+      "ndcg@5": 0.2546,
+      "precision@10": 0.1848,
+      "recall@10": 0.1011,
+      "mrr@10": 0.4073,
+      "ndcg@10": 0.2357
+    },
+    "sample_successes": [
+      {
+        "query_id": "PLAIN-1130",
+        "query_text": "ergothioneine",
+        "num_relevant_in_qrels": 1,
+        "top_docs": [
+          {
+            "doc_id": "MED-4165",
+            "title": "Dietary sources and antioxidant effects of ergothioneine.",
+            "distance": 0.294,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-2619",
+            "title": "Genotoxic and mutagenic effects of erythrosine B, a xanthene food dye, on HepG2 cells.",
+            "distance": 0.3751,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4124",
+            "title": "Erythritol is a sweet antioxidant.",
+            "distance": 0.4052,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-905",
+            "title": "Inhibition of angiotensin convertin enzyme (ACE) activity by the anthocyanins delphinidin- and cyanidin-3-O-sambubiosides from Hibiscus sabdariffa.",
+            "distance": 0.4527,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-3110",
+            "title": "Aryl Hydrocarbon Receptor (AHR)-Active Pharmaceuticals Are Selective AHR Modulators in MDA-MB-468 and BT474 Breast Cancer Cells",
+            "distance": 0.5092,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "ndcg@5": 1.0,
+          "precision@10": 0.1,
+          "recall@10": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        }
+      },
+      {
+        "query_id": "PLAIN-1805",
+        "query_text": "Parkinson's disease",
+        "num_relevant_in_qrels": 116,
+        "top_docs": [
+          {
+            "doc_id": "MED-2177",
+            "title": "Chronic Parkinsonism in humans due to a product of meperidine-analog synthesis.",
+            "distance": 0.2292,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-3940",
+            "title": "Lewy pathology is not the first sign of degeneration in vulnerable neurons in Parkinson disease",
+            "distance": 0.2557,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-2165",
+            "title": "Elevated levels of harman and norharman in cerebrospinal fluid of parkinsonian patients.",
+            "distance": 0.2595,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-4939",
+            "title": "Dieldrin-induced neurotoxicity: relevance to Parkinson's disease pathogenesis.",
+            "distance": 0.3009,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-3936",
+            "title": "Elevated Serum Pesticide Levels and Risk of Parkinson Disease",
+            "distance": 0.3069,
+            "qrel_score": 1
+          }
+        ],
+        "metrics": {
+          "precision@5": 1.0,
+          "recall@5": 0.0431,
+          "mrr@5": 1.0,
+          "ndcg@5": 1.0,
+          "precision@10": 1.0,
+          "recall@10": 0.0862,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        }
+      },
+      {
+        "query_id": "PLAIN-2061",
+        "query_text": "seafood",
+        "num_relevant_in_qrels": 410,
+        "top_docs": [
+          {
+            "doc_id": "MED-4960",
+            "title": "A fishy cause of sudden near fatal hypotension.",
+            "distance": 0.3971,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-4735",
+            "title": "Dioxins, polychlorinated biphenyls, methyl mercury and omega-3 polyunsaturated fatty acids as biomarkers of fish consumption.",
+            "distance": 0.409,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-4944",
+            "title": "Studies of fish consumption as source of methylmercury should consider fish-meal-fed farmed fish and other animal foods.",
+            "distance": 0.4227,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-4791",
+            "title": "Bovine spongiform encephalopathy and aquaculture.",
+            "distance": 0.4263,
+            "qrel_score": 1
+          },
+          {
+            "doc_id": "MED-5102",
+            "title": "Simulated impact of a fish based shift in the population n--3 fatty acids intake on exposure to dioxins and dioxin-like compounds.",
+            "distance": 0.4284,
+            "qrel_score": 1
+          }
+        ],
+        "metrics": {
+          "precision@5": 1.0,
+          "recall@5": 0.0122,
+          "mrr@5": 1.0,
+          "ndcg@5": 1.0,
+          "precision@10": 1.0,
+          "recall@10": 0.0244,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0
+        }
+      }
+    ],
+    "sample_failures": [
+      {
+        "query_id": "PLAIN-23",
+        "query_text": "How to Reduce Exposure to Alkylphenols Through Your Diet",
+        "num_relevant_in_qrels": 90,
+        "top_docs": [
+          {
+            "doc_id": "MED-5072",
+            "title": "Lycopene-rich treatments modify noneosinophilic airway inflammation in asthma: proof of concept.",
+            "distance": 0.4497,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-1169",
+            "title": "Reduction in urinary organophosphate pesticide metabolites in adults after a week-long organic diet.",
+            "distance": 0.4504,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4195",
+            "title": "Effects of chlorophyll and chlorophyllin on low-dose aflatoxin B(1) pharmacokinetics in human volunteers.",
+            "distance": 0.4548,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4347",
+            "title": "A legume-based hypocaloric diet reduces proinflammatory status and improves metabolic features in overweight/obese subjects.",
+            "distance": 0.4574,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4059",
+            "title": "Effect of diet on serum albumin and hemoglobin adducts of 2-amino-1-methyl-6-phenylimidazo[4,5-b]pyridine (PhIP) in humans.",
+            "distance": 0.4656,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "ndcg@5": 0.0,
+          "precision@10": 0.0,
+          "recall@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0
+        }
+      },
+      {
+        "query_id": "PLAIN-133",
+        "query_text": "Starving Tumors of Their Blood Supply",
+        "num_relevant_in_qrels": 36,
+        "top_docs": [
+          {
+            "doc_id": "MED-4436",
+            "title": "Consumption of meat and dairy and lymphoma risk in the European Prospective Investigation into Cancer and Nutrition.",
+            "distance": 0.511,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4095",
+            "title": "Mortality from Western cancers rose dramatically among African-Americans during the 20th century: are dietary animal products to blame?",
+            "distance": 0.5286,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4484",
+            "title": "Salt, processed meat and the risk of cancer.",
+            "distance": 0.5381,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4433",
+            "title": "Cancer mortality in poultry slaughtering/processing plant workers belonging to a union pension fund.",
+            "distance": 0.5465,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-2162",
+            "title": "Overweight, obesity, and mortality from cancer in a prospectively studied cohort of U.S. adults.",
+            "distance": 0.5469,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "ndcg@5": 0.0,
+          "precision@10": 0.0,
+          "recall@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0
+        }
+      },
+      {
+        "query_id": "PLAIN-217",
+        "query_text": "Plant-Based Diets for Psoriasis",
+        "num_relevant_in_qrels": 36,
+        "top_docs": [
+          {
+            "doc_id": "MED-3931",
+            "title": "Pilot dietary study with normoproteic protein-redistributed plant-food diet and motor performance in patients with Parkinson's disease.",
+            "distance": 0.4921,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4709",
+            "title": "Olive oil and walnut breakfasts reduce the postprandial inflammatory response in mononuclear cells compared with a butter breakfast in healthy men.",
+            "distance": 0.4944,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-5231",
+            "title": "Plant-based foods as a source of lipotropes for human nutrition: a survey of in vivo studies.",
+            "distance": 0.4983,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-1262",
+            "title": "Effect of fruit restriction on glycemic control in patients with type 2 diabetes – a randomized trial",
+            "distance": 0.5284,
+            "qrel_score": 0
+          },
+          {
+            "doc_id": "MED-4232",
+            "title": "Food groups and risk of benign prostatic hyperplasia.",
+            "distance": 0.5307,
+            "qrel_score": 0
+          }
+        ],
+        "metrics": {
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "ndcg@5": 0.0,
+          "precision@10": 0.0,
+          "recall@10": 0.0,
+          "mrr@10": 0.0,
+          "ndcg@10": 0.0
+        }
+      }
+    ]
+  }
+]
