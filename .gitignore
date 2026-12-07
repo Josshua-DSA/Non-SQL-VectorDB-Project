@@ -1,0 +1,18 @@
+# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset & Vector DB storage (unduh ulang via src/download_dataset.py)
+data/
+*.zip
+chroma_data/
+qdrant_data/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+.env
