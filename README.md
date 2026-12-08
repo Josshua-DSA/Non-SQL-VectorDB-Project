@@ -122,8 +122,8 @@ python src/edge_cases.py
 | Konfigurasi | P@5 | R@5 | MRR@5 | nDCG@5 | P@10 | R@10 | MRR@10 | nDCG@10 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **`chunk_120_minilm`** | **0.3071** | **0.1226** | **0.5246** | **0.3572** | **0.2399** | **0.1570** | **0.5314** | **0.3265** |
-| `chunk_250_minilm` | 0.3022 | 0.1151 | 0.4967 | 0.3389 | 0.2399 | 0.1539 | 0.5028 | 0.3136 |
-| `chunk_250_multilingual` | 0.2297 | 0.0788 | 0.3983 | 0.2546 | 0.1848 | 0.1011 | 0.4073 | 0.2357 |
+| `chunk_250_minilm` | 0.3046 | 0.1177 | 0.5056 | 0.3429 | **0.2406** | 0.1542 | 0.5108 | 0.3159 |
+| `chunk_250_multilingual` | 0.2297 | 0.0788 | 0.3983 | 0.2546 | 0.1848 | 0.1011 | 0.4074 | 0.2357 |
 
 Detail lengkap termasuk definisi matematis metrik, contoh hasil sukses, contoh kegagalan (`PLAIN-227`, `PLAIN-320`), dan hasil uji kasus tepi tersedia di [`docs/evaluation_results.md`](docs/evaluation_results.md) dan [`docs/edge_case_results.md`](docs/edge_case_results.md).
 

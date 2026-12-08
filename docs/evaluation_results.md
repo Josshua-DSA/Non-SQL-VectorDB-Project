@@ -13,9 +13,9 @@ Evaluasi dilakukan secara konsisten pada **323 query resmi** di `qrels/test.tsv`
 
 | Konfigurasi | Model Embedding | Chunk / Overlap | Chunks | P@5 | R@5 | MRR@5 | nDCG@5 | P@10 | R@10 | MRR@10 | nDCG@10 | Waktu (s) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `chunk_120_minilm` | `all-MiniLM-L6-v2` | 120 / 20 | 9158 | 0.3071 | 0.1226 | 0.5246 | 0.3572 | 0.2399 | 0.1570 | 0.5314 | 0.3265 | 3.24 |
-| `chunk_250_minilm` | `all-MiniLM-L6-v2` | 250 / 50 | 4808 | 0.3022 | 0.1151 | 0.4967 | 0.3389 | 0.2399 | 0.1539 | 0.5028 | 0.3136 | 2.51 |
-| `chunk_250_multilingual` | `paraphrase-multilingual-MiniLM-L12-v2` | 250 / 50 | 4808 | 0.2297 | 0.0788 | 0.3983 | 0.2546 | 0.1848 | 0.1011 | 0.4073 | 0.2357 | 3.25 |
+| `chunk_120_minilm` | `all-MiniLM-L6-v2` | 120 / 20 | 9158 | 0.3071 | 0.1226 | 0.5246 | 0.3572 | 0.2399 | 0.1570 | 0.5314 | 0.3265 | 4.23 |
+| `chunk_250_minilm` | `all-MiniLM-L6-v2` | 250 / 50 | 4808 | 0.3046 | 0.1177 | 0.5056 | 0.3429 | 0.2406 | 0.1542 | 0.5108 | 0.3159 | 3.19 |
+| `chunk_250_multilingual` | `paraphrase-multilingual-MiniLM-L12-v2` | 250 / 50 | 4808 | 0.2297 | 0.0788 | 0.3983 | 0.2546 | 0.1848 | 0.1011 | 0.4074 | 0.2357 | 4.32 |
 
 Konfigurasi terbaik berdasarkan **nDCG@10** adalah **`chunk_120_minilm`** (`nDCG@10 = 0.3265`, `Recall@10 = 0.1570`, `MRR@10 = 0.5314`).
 
